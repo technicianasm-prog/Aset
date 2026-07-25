@@ -1,12 +1,19 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aplikasi Apps Script</title>
+    <title>Inventarisasi Aset BAZNAS Karawang</title>
+
+    <!-- LINK FAVICON BAZNAS -->
+    <link rel="icon" type="image/x-icon" href="https://i.ibb.co.com/d4KyCBSH/New-Logo-Baznas-Karawang-Headers-2.png">
+
     <style>
         /* Menghilangkan margin bawaan browser dan membuat halaman memenuhi layar */
-        html, body {
+        
+        html,
+        body {
             margin: 0;
             padding: 0;
             width: 100%;
@@ -14,8 +21,8 @@
             overflow: hidden;
             background-color: #ffffff;
         }
-
         /* Styling container iframe agar responsif dan penuh */
+        
         .iframe-container {
             position: absolute;
             top: 0;
@@ -24,7 +31,7 @@
             height: 100%;
             border: none;
         }
-
+        
         iframe {
             width: 100%;
             height: 100%;
@@ -33,15 +40,15 @@
         }
     </style>
 </head>
+
 <body>
 
     <div class="iframe-container">
         <!-- GANTI URL src di bawah ini dengan URL Web App Google Apps Script Anda -->
-        <iframe src="https://script.google.com/macros/s/AKfycbyn29OXMzH2NzSkRrcJ83q3F6_S_c7UF4d-M2Deks0X3j__Mub7GpKPR4PFWIAk0U-PQg/exec" 
-                allow="geolocation; microphone; camera; midi; encrypted-media;" 
-                sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+        <iframe src="https://script.google.com/macros/s/AKfycbyn29OXMzH2NzSkRrcJ83q3F6_S_c7UF4d-M2Deks0X3j__Mub7GpKPR4PFWIAk0U-PQg/exec" allow="geolocation; microphone; camera; midi; encrypted-media;" sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
         </iframe>
     </div>
 
 </body>
+
 </html>
